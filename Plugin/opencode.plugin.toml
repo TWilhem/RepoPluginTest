@@ -1,0 +1,4 @@
+name = "Opencode"
+description = "TUI de connexion IA"
+command = "opencode"
+args = []
